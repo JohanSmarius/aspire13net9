@@ -1,0 +1,21 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.0.0-preview.1.25528.8">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>9ac8230e-7794-4424-bbe6-3591ce2da3ac</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\aspire13net9.ApiService\aspire13net9.ApiService.csproj" />
+    <ProjectReference Include="..\aspire13net9.Web\aspire13net9.Web.csproj" />
+  </ItemGroup>
+
+    <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Maui" Version="13.0.0-preview.1.25526.3" />
+  </ItemGroup>
+
+</Project>
+
