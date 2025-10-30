@@ -23,8 +23,10 @@ string[] summaries = ["Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "
 
 app.MapGet("/", () => "API service is running. Navigate to /weatherforecast to see sample data.");
 
-app.MapGet("/weatherforecast", () =>
+app.MapGet("/weatherforecast", (ILogger<Program> logger) =>
 {
+    logger.LogInformation("Generating weather forecast data.");
+
     var forecast = Enumerable.Range(1, 5).Select(index =>
         new WeatherForecast
         (

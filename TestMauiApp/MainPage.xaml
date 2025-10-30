@@ -24,6 +24,15 @@
                 SemanticProperties.HeadingLevel="Level2"
                 SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
 
+            <Label Text="New version"
+                   SemanticProperties.Description="New version label" />
+
+            <Editor
+                x:Name="InputEditor"
+                Placeholder="Enter text here"
+                AutoSize="TextChanges"
+                SemanticProperties.Hint="Input editor for entering text" />
+
             <Button
                 x:Name="CounterBtn"
                 Text="Click me" 

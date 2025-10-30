@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.8.0.0
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11123.170 d18.0
 MinimumVisualStudioVersion = 17.8.0.0
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "aspire13net9.AppHost", "aspire13net9.AppHost\aspire13net9.AppHost.csproj", "{F24A95C9-B616-4023-B250-F7EBFF672CB9}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "aspire13net9.Web", "aspire13net9.Web\aspire13net9.Web.csproj", "{A1A4B16D-582C-4C8E-9B05-54751F06E61C}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestMauiApp", "TestMauiApp\TestMauiApp.csproj", "{A7858B37-2FC2-4699-8710-EFB6B43E4867}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "AllServiceDefaults", "AllServiceDefaults\AllServiceDefaults.shproj", "{73C84BC6-3789-44B3-BD0A-CB6002D9FF64}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -89,5 +91,9 @@ Global
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {962FE549-AFED-4E7F-8CC2-353165C65A6B}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		AllServiceDefaults\AllServiceDefaults.projitems*{73c84bc6-3789-44b3-bd0a-cb6002d9ff64}*SharedItemsImports = 13
+		AllServiceDefaults\AllServiceDefaults.projitems*{a7858b37-2fc2-4699-8710-efb6b43e4867}*SharedItemsImports = 5
 	EndGlobalSection
 EndGlobal
